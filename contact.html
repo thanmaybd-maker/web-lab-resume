@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Thanmay BD</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>THANMAY BD</h1>
+    <p>B.E. Computer Science and Engineering, 5th Semester</p>
+</header>
+
+<nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+</nav>
+
+<main>
+    <section class="box">
+        <h2>Contact Form</h2>
+        <p>Fill the form and click Submit. The details will be shown below the form.</p>
+
+        <form id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name">
+            <span class="error" id="nameError"></span>
+
+            <label for="email">Email</label>
+            <input type="email" id="email">
+            <span class="error" id="emailError"></span>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" maxlength="10">
+            <span class="error" id="phoneError"></span>
+
+            <label for="date">Date</label>
+            <input type="date" id="date">
+            <span class="error" id="dateError"></span>
+
+            <p>Reason</p>
+            <input type="radio" name="reason" value="Project" id="r1" checked> <label class="inline" for="r1">Project</label>
+            <input type="radio" name="reason" value="Internship" id="r2"> <label class="inline" for="r2">Internship</label>
+            <input type="radio" name="reason" value="Other" id="r3"> <label class="inline" for="r3">Other</label>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"></textarea>
+            <span class="error" id="messageError"></span>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <div id="output"></div>
+        <p class="note">This is a static page, so the message is only shown here. It is not sent or stored.</p>
+    </section>
+
+    <section class="box">
+        <h2>Other Link</h2>
+        <p>GitHub: <a href="https://github.com/thanmaybd-maker">github.com/thanmaybd-maker</a></p>
+    </section>
+</main>
+
+<footer>
+    <p>Thanmay BD | 4PM24CS165 | PESITM, Shivamogga</p>
+</footer>
+
+</body>
+</html>

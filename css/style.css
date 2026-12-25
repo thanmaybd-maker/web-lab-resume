@@ -1,0 +1,203 @@
+/* common styles for all pages */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 0;
+    line-height: 1.5;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0 0;
+}
+
+/* menu */
+
+nav {
+    background-color: #1769aa;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+nav a:hover, nav a.active {
+    background-color: darkblue;
+}
+
+/* content */
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .box {
+    flex: 1;
+}
+
+h2 {
+    color: #1769aa;
+    margin-top: 0;
+}
+
+.note {
+    color: #555555;
+    font-size: 14px;
+}
+
+/* table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #d6e6f5;
+}
+
+/* images */
+
+figure {
+    margin: 0 0 10px 0;
+}
+
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border: 1px solid gray;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* form */
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+label.inline {
+    display: inline;
+    margin-right: 15px;
+}
+
+input[type=text], input[type=email], input[type=tel], input[type=date], textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+#output {
+    display: none;
+    background-color: #eeeeee;
+    padding: 12px;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+/* tablet */
+
+@media (max-width: 900px) {
+    main {
+        width: 92%;
+    }
+}
+
+/* mobile */
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .row {
+        display: block;
+    }
+
+    .box {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 4px;
+        font-size: 13px;
+    }
+}
+
+/* print only the resume, not the menu */
+
+@media print {
+    nav, footer, button {
+        display: none;
+    }
+}
